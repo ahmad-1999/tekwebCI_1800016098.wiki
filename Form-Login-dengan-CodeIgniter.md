@@ -20,3 +20,6 @@ Maka hasilnya seperti ini dengan url http://localhost:8080 ![image](https://user
      * Melakukan koneksi ke database  dengan membuka folder config dan pilih **Database.php** dan kon figurasikan sesuai dibawah ini dan untuk dasabase disesuaikan dengan nama database yang sudag dibuat : ![image](https://user-images.githubusercontent.com/62317026/86705435-14f10080-c040-11ea-9bbe-e91577c44866.png)
 
      * Pada bagian folder models buat file baru M_user dan berikan kode seperti dibawah ini untuk melakukan pemanggilan data pada database : ![image](https://user-images.githubusercontent.com/62317026/86705635-4964bc80-c040-11ea-809d-63440f0e8024.png)
+
+     * Buka folder public dan cari form index form login yang ada di dalam folder template dan copy kode nya dan masukan ke dalam folder view dalam file **user_form.php** seperti dibawah ini : ![image](https://user-images.githubusercontent.com/62317026/86773473-e430bb80-c07f-11ea-9cc3-29002a750e6b.png)
+Kemudian pada bagian pemanggilan css, js dll tambahkan perintah **<?= base_url('template');?>** 
