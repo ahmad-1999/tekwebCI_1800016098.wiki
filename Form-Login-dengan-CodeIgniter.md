@@ -10,3 +10,13 @@ CodeIgniter merupakan aplikasi sumber terbuka yang berupa kerangka kerja PHP den
 Maka hasilnya seperti ini dengan url http://localhost:8080 ![image](https://user-images.githubusercontent.com/62317026/86692260-cd647780-c033-11ea-92f4-7a98b9df99b6.png)
 
 4. Siapkan tamplate Login dan Fortopolio ![image](https://user-images.githubusercontent.com/62317026/86693747-254fae00-c035-11ea-9839-ee05d9978720.png) ![1](https://user-images.githubusercontent.com/62317026/86694273-a444e680-c035-11ea-8a08-4ff9af242de7.png)
+
+5. Simpan tamplate tersebut ke dalam folder login\public yang ada di dalam htdocs. Dengan membuat folder baru template untuk template login dan tamplate2 untuk dasbos atau halaman lougot. ![1](https://user-images.githubusercontent.com/62317026/86699958-e0c71100-c03a-11ea-9b87-e1a8625d0696.png)
+
+6. Mebuat database seperti di bawah ini : ![1](https://user-images.githubusercontent.com/62317026/86702547-43b9a780-c03d-11ea-8742-f84b103cc3e1.png) 
+
+7. Memasang beberapa komponen CI kedalam form login dengan langkah berikut ini:
+
+     * Melakukan koneksi ke database  dengan membuka folder config dan pilih **Database.php** dan kon figurasikan sesuai dibawah ini dan untuk dasabase disesuaikan dengan nama database yang sudag dibuat : ![image](https://user-images.githubusercontent.com/62317026/86705435-14f10080-c040-11ea-9bbe-e91577c44866.png)
+
+     * Pada bagian folder models buat file baru M_user dan berikan kode seperti dibawah ini untuk melakukan pemanggilan data pada database : ![image](https://user-images.githubusercontent.com/62317026/86705635-4964bc80-c040-11ea-809d-63440f0e8024.png)
