@@ -21,5 +21,11 @@ Maka hasilnya seperti ini dengan url http://localhost:8080 ![image](https://user
 
      * Pada bagian folder models buat file baru M_user dan berikan kode seperti dibawah ini untuk melakukan pemanggilan data pada database : ![image](https://user-images.githubusercontent.com/62317026/86705635-4964bc80-c040-11ea-809d-63440f0e8024.png)
 
-     * Buka folder public dan cari form index form login yang ada di dalam folder template dan copy kode nya dan masukan ke dalam folder view dalam file **user_form.php** seperti dibawah ini : ![image](https://user-images.githubusercontent.com/62317026/86773473-e430bb80-c07f-11ea-9cc3-29002a750e6b.png)
-Kemudian pada bagian pemanggilan css, js dll tambahkan perintah **<?= base_url('template');?>** 
+     * Buka folder public dan cari form index form login yang ada di dalam folder template dan copy kode nya dan masukan ke dalam folder views dalam file **user_form.php** seperti dibawah ini : ![image](https://user-images.githubusercontent.com/62317026/86773473-e430bb80-c07f-11ea-9cc3-29002a750e6b.png)
+Kemudian pada bagian pemanggilan css, js, dll tambahkan perintah <?= base_url('template');?>/ , selanjutnya tambah kan action="<?= base_url('login/login_action'); ?>" pada form untuk mengelola data yang akan di inputkan.
+
+     * Buat file Login.php pada folder Controllers dan tulisa kode dibawah ini : ![image](https://user-images.githubusercontent.com/62317026/86775544-aaf94b00-c081-11ea-883e-f1717cbbf6dc.png)
+Pada functions index untuk menampilkan form logim pada views. Untuk login_action melakukan pembacaan input username dan password apakah terdaftar di data base atau belum. jika sudah makan akan masuk ke halaman user jika belum akan tetap berada dalam form login.
+
+     * Buat file **user_dasbor.php** dalam folder views kemudian copi paste seperti form login Kemudian pada bagian pemanggilan css, js, dll tambahkan perintah <?= base_url('tamplate2');?>/  : ![image](https://user-images.githubusercontent.com/62317026/86777215-0b3cbc80-c083-11ea-8e17-987ea887af41.png)
+Selanjutnya bagian href="<?= base_url('login/logout'); ?>" untuk melalukan lougot dan ganti nama download yang sebelumnya menjadi lougot.
