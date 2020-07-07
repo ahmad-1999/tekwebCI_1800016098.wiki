@@ -24,8 +24,14 @@ Maka hasilnya seperti ini dengan url http://localhost:8080 ![image](https://user
      * Buka folder public dan cari form index form login yang ada di dalam folder template dan copy kode nya dan masukan ke dalam folder views dalam file **user_form.php** seperti dibawah ini : ![image](https://user-images.githubusercontent.com/62317026/86773473-e430bb80-c07f-11ea-9cc3-29002a750e6b.png)
 Kemudian pada bagian pemanggilan css, js, dll tambahkan perintah <?= base_url('template');?>/ , selanjutnya tambah kan action="<?= base_url('login/login_action'); ?>" pada form untuk mengelola data yang akan di inputkan.
 
-     * Buat file Login.php pada folder Controllers dan tulisa kode dibawah ini : ![image](https://user-images.githubusercontent.com/62317026/86775544-aaf94b00-c081-11ea-883e-f1717cbbf6dc.png)
-Pada functions index untuk menampilkan form logim pada views. Untuk login_action melakukan pembacaan input username dan password apakah terdaftar di data base atau belum. jika sudah makan akan masuk ke halaman user jika belum akan tetap berada dalam form login.
+     * Buat file Login.php pada folder Controllers dan tulisan kode dibawah ini : ![image](https://user-images.githubusercontent.com/62317026/86775544-aaf94b00-c081-11ea-883e-f1717cbbf6dc.png)
+Pada functions index untuk menampilkan form logim pada views. Untuk login_action melakukan pembacaan input username dan password apakah terdaftar di data base atau belum. jika sudah makan akan masuk ke halaman user jika belum akan tetap berada dalam form login. dan untuk function lougot untuk keluar dari halaman.
 
      * Buat file **user_dasbor.php** dalam folder views kemudian copi paste seperti form login Kemudian pada bagian pemanggilan css, js, dll tambahkan perintah <?= base_url('tamplate2');?>/  : ![image](https://user-images.githubusercontent.com/62317026/86777215-0b3cbc80-c083-11ea-8e17-987ea887af41.png)
 Selanjutnya bagian href="<?= base_url('login/logout'); ?>" untuk melalukan lougot dan ganti nama download yang sebelumnya menjadi lougot.
+
+     * Buat file User.php pada folder Controllers dan tulisan kode dibawah ini untuk menampilkan dasbor Fortopolio : ![image](https://user-images.githubusercontent.com/62317026/86779478-d2521700-c085-11ea-9c21-bd4ccb39872a.png)
+
+     * Masukan data secara manual dalam database agar dapat melakukan login : ![image](https://user-images.githubusercontent.com/62317026/86779574-ef86e580-c085-11ea-848f-48b8beb461d8.png)
+
+     * kemudian melihat dengan menggunakan cmd dengan perintah yang sama dengan saat melihat instalasi. 
